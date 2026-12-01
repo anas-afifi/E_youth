@@ -57,7 +57,7 @@ E_youth/
 ### Run the Tests
 1. Clone the repository:
    ```bash
-   git clone https://github.com/anass123456-png/E_youth.git
+   git clone https://github.com/anas-afifi/E_youth.git
    cd E_youth
    ```
 2. Install dependencies and run the test suite:
@@ -69,7 +69,7 @@ E_youth/
 ---
 
 ## 📎 Related Manual QA Artifacts
-Looking for the SRS-based manual test cases and bug reports for E-YOUTH? Check out the [Manual QA Testing Portfolio](https://github.com/anass123456-png/manual-project-s-1).
+Looking for the SRS-based manual test cases and bug reports for E-YOUTH? Check out the [Manual QA Testing Portfolio](https://github.com/anas-afifi/manual-project-s-1).
 
 ## 👤 Author
 **Anas Afifi** — Software Test Engineer (Manual & Automation)  
